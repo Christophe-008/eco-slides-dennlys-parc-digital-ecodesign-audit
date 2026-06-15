@@ -1,0 +1,1798 @@
+
+
+===== PAGE 1 =====
+ Upskilling  -  éco-conception  des  services  numériques                  
+                 
+Christophe  DELOBEL  20/05/2026  christophe@createur-design.fr  
+
+
+
+===== PAGE 2 =====
+Qui  suis-je  ?  
+ 
+Consultant  &  développeur  web  indépendant  avec  plus  de  15  ans  d’expérience  dans  le  numérique,  
+j’accompagne
+ 
+des
+ 
+PME,
+ 
+PMI
+ 
+et
+ 
+artisans
+ 
+dans
+ 
+l’élaboration
+ 
+de
+ 
+leur
+ 
+stratégie
+ 
+de
+ 
+communication
+ 
+et
+ 
+de
+ 
+présence
+ 
+sur
+ 
+Internet.
+ 
+En  parallèle  de  mon  activité,  j’interviens  également  comme  formateur  auprès  de  futurs  concepteurs  
+développeurs
+ 
+d’applications
+ 
+au
+ 
+sein
+ 
+du
+ 
+centre
+ 
+de
+ 
+formation
+ 
+Simplon,
+ 
+sur
+ 
+le
+ 
+campus
+ 
+distanciel.
+ 
+Cette  double  activité  me  permet  d’aborder  les  projets  numériques  sous  différents  angles  :  technique,  
+accompagnement,
+ 
+transmission
+ 
+des
+ 
+compétences
+ 
+et
+ 
+amélioration
+ 
+continue
+ 
+des
+ 
+pratiques.
+ 
+   
+ page  2  
+
+
+===== PAGE 3 =====
+Remerciements  
+ 
+Je  souhaite  remercier  Samuel  Trouchaud  pour  son  accompagnement  et  le  partage  de  ses  connaissances  
+tout
+ 
+au
+ 
+long
+ 
+de
+ 
+cette
+ 
+formation.
+ 
+Merci  également  à  l’ensemble  de  la  promotion  pour  la  qualité  des  échanges,  l’entraide  et  la  bonne  ambiance  
+qui
+ 
+ont
+ 
+contribué
+ 
+à
+ 
+rendre
+ 
+ce
+ 
+parcours
+ 
+enrichissant,
+ 
+aussi
+ 
+bien
+ 
+sur
+ 
+le
+ 
+plan
+ 
+professionnel
+ 
+qu’humain.
+ 
+     
+ page  3  
+
+
+===== PAGE 4 =====
+Référentiel  de  compétences  mobilisées  
+ C1.  Conduire  une  ACV  simplifiée  d’un  service  numérique ,  en  appliquant  une  méthode  adaptée  et  en  identifiant,  par  phase,  ses  externalités  négatives  sur  l’environnement  afin  d’identifier  les  unités  fonctionnelles  et  les  composants  les  plus  impactants   C2.  Contribuer  au  cadrage  d’un  projet  d’éco-conception  de  service  numérique  en  sensibilisant  les  parties  prenantes  aux  enjeux  d’optimisation  d’empreinte  environnementale  et  en  les  confrontant  aux  conclusions  de  l’ACV  simplifiée  afin  de  les  mettre  en  capacité  de  valider  le  périmètre  et  les  objectifs  de  réduction  du  projet   C3.  Élaborer  un  référentiel  d’éco-conception ,  à  partir  des  objectifs  de  réduction  et  des  référentiels  en  vigueur,  en  définissant  des  bonnes  pratiques  et  leurs  moyens  d’évaluation  et  en  déterminant  la  stratégie  d’évaluation  de  la  conformité  afin  de  définir  un  plan  d’action  technique  de  réduction  de  l’empreinte  environnementale  d’un  service  numérique   C4.  Optimiser  un  service  numérique  en  adaptant  et  en  testant  les  interfaces,  les  configurations  et  le  code  dans  le  respect  du  référentiel  d’éco-conception  du  projet,  afin  de  réduire  son  empreinte  environnementale   C5.  Évaluer  l’empreinte  environnementale  d’un  service  numérique ,  en  collectant  et  en  analysant,  à  l’aide  d’un  outil  dédié,  ses  données  de  fonctionnement  et  de  consommation,  afin  d'identifier,  dans  une  démarche  d’amélioration  continue,  des  axes  d’optimisation   
+ page  4  
+
+
+===== PAGE 5 =====
+Contexte  &  parties  prenantes  
+Service  &  périmètre  
+Dans  le  cadre  de  cette  démarche  d’éco-conception,  l’étude  porte  sur  le  site  web  de  Dennlys  Parc ,  parc  
+d’attractions
+ 
+familial
+ 
+situé
+ 
+dans
+ 
+les
+ 
+Hauts-de-France.
+ 
+Le  site  internet  constitue  un  point  central  dans  la  relation  entre  le  parc  et  ses  visiteurs.  Il  permet  notamment  
+d’accéder
+ 
+aux
+ 
+informations
+ 
+pratiques,
+ 
+horaires,
+ 
+attractions,
+ 
+contenus
+ 
+visuels,
+ 
+actualités
+ 
+ainsi
+ 
+qu’aux
+ 
+éléments
+ 
+nécessaires
+ 
+à
+ 
+la
+ 
+préparation
+ 
+d’une
+ 
+visite.
+ 
+Le  périmètre  d’étude  concerne  le  service  numérique  public  accessible  aux  visiteurs  sur  ordinateur  et  mobile.  
+Le  service  étudié  s’inscrit  dans  une  logique  d’ amélioration  continue  sur  un  environnement  déjà  en  
+production,
+ 
+avec
+ 
+un
+ 
+accès
+ 
+complet
+ 
+aux
+ 
+éléments
+ 
+techniques
+ 
+nécessaires
+ 
+à
+ 
+l’analyse
+ 
+:
+ 
+code
+ 
+source,
+ 
+infrastructure,
+ 
+ressources
+ 
+front-end
+ 
+et
+ 
+outils
+ 
+d’observation.
+ 
+ 
+Parties  prenantes  
+Les  principales  parties  prenantes  identifiées  sont  :  
+Utilisateurs  finaux  
+●  familles  avec  enfants  (cible  principale)  ;  ●  groupes  scolaires  ;  ●  comités  d’entreprise  et  groupes  organisés  ;  ●  visiteurs  occasionnels  issus  du  tourisme  local  et  régional.  
+Ces  utilisateurs  interagissent  avec  le  service  numérique  principalement  dans  le  cadre  de  la  préparation  d’une  
+visite.
+ 
+Équipes  métier  
+●  équipes  en  charge  des  contenus  et  de  l’exploitation  du  site  ●  acteurs  participant  aux  orientations  et  évolutions  du  service  numérique  
+Équipe  technique  
+●  développement  et  maintenance  du  service  ●  administration  technique  et  évolution  du  site  ●  gestion  de  l’hébergement  et  des  composants  participant  au  fonctionnement  du  service  numérique  
+Infrastructure  technique  
+●  terminaux  utilisateurs  (smartphones,  ordinateurs)  ●  équipements  réseau  ●  infrastructure  serveur  et  hébergement  
+ page  5  
+
+
+===== PAGE 6 =====
+Ces  composants  participent  directement  au  fonctionnement  du  service  numérique  et  influencent  son  
+empreinte
+ 
+environnementale.
+ 
+ 
+Contraintes  
+Technique  
+●  service  déjà  en  production  ●  nécessité  d’intégrer  les  optimisations  dans  une  architecture  existante  ●  présence  de  ressources  médias  et  composants  techniques  participant  au  poids  global  du  service  ●  nécessité  de  privilégier  une  amélioration  progressive  compatible  avec  le  fonctionnement  actuel  
+Budget  
+●  priorisation  des  optimisations  selon  leur  rapport  impact  environnemental  /  effort  d’implémentation  ●  recherche  d’améliorations  mesurables  avec  un  coût  de  mise  en  œuvre  maîtrisé  
+Organisation  
+●  nécessité  de  préserver  la  continuité  de  service  ●  évolutions  compatibles  avec  les  contraintes  d’exploitation  et  de  maintenance  existantes  ●  intégration  progressive  des  améliorations  afin  de  limiter  les  impacts  sur  le  fonctionnement  du  service  
+Expérience  utilisateur  
+La  démarche  d’éco-conception  vise  à  réduire  l’empreinte  environnementale  du  service  numérique  sans  
+dégrader
+ 
+l’expérience
+ 
+utilisateur.
+ 
+L’objectif  recherché  consiste  à  trouver  un  équilibre  entre  sobriété  numérique,  performance  technique,  
+accessibilité
+ 
+et
+ 
+qualité
+ 
+d’usage
+ 
+afin
+ 
+de
+ 
+conserver
+ 
+une
+ 
+navigation
+ 
+adaptée
+ 
+aux
+ 
+attentes
+ 
+des
+ 
+visiteurs.
+ 
+ 
+ 
+ page  6  
+
+
+===== PAGE 7 =====
+Méthode  d’Analyse  du  Cycle  de  Vie  simplifiée  
+Choix  de  la  méthode  
+Dans  le  cadre  de  cette  étude,  une  démarche  d’Analyse  du  Cycle  de  Vie  ( ACV )  simplifiée  de  type  «  screening  
+»
+ 
+a
+ 
+été
+ 
+retenue.
+ 
+Cette  approche  vise  à  identifier  les  principaux  postes  d’impact  environnemental  d’un  service  numérique  à  
+partir
+ 
+de
+ 
+données
+ 
+observables
+ 
+et
+ 
+d’outils
+ 
+d’analyse
+ 
+technique
+ 
+afin
+ 
+de
+ 
+prioriser
+ 
+les
+ 
+actions
+ 
+d’amélioration.
+ 
+L’analyse  se  concentre  principalement  sur  les  éléments  directement  observables  lors  du  fonctionnement  du  
+service
+ 
+numérique
+ 
+:
+ 
+●  terminal  utilisateur  ●  réseau  ●  infrastructure  serveur  ●  ressources  numériques  chargées  lors  de  la  navigation  
+En  l’absence  de  données  détaillées  concernant  certains  équipements  matériels  et  l’ensemble  de  la  chaîne  
+d’infrastructure,
+ 
+les
+ 
+limites
+ 
+méthodologiques
+ 
+sont
+ 
+documentées
+ 
+et
+ 
+l’analyse
+ 
+s’oriente
+ 
+principalement
+ 
+vers
+ 
+la
+ 
+phase
+ 
+d’utilisation,
+ 
+phase
+ 
+pour
+ 
+laquelle
+ 
+les
+ 
+données
+ 
+exploitables
+ 
+sont
+ 
+les
+ 
+plus
+ 
+accessibles
+ 
+dans
+ 
+le
+ 
+cadre
+ 
+du
+ 
+projet.
+ 
+L’approche  retenue  repose  sur  une  analyse  multicritères  et  multi-composants  appliquée  aux  différentes  
+phases
+ 
+du
+ 
+cycle
+ 
+de
+ 
+vie
+ 
+du
+ 
+service
+ 
+numérique.
+ 
+ 
+Unité  fonctionnelle  (UF)  
+L’unité  fonctionnelle  retenue  pour  cette  étude  est  :  
+«  Préparer  une  visite  sur  le  site  Dennlys  Parc »  
+Parcours  utilisateur  étudié  (généralisé)  
+1.  Arrivée  sur  la  page  d’accueil  2.  Consultation  des  attractions  3.  Navigation  entre  les  contenus  4.  Consultation  des  informations  pratiques  5.  Consultation  des  médias  (images,  contenus  interactifs)  6.  Préparation  d’une  visite  
+Cette  unité  fonctionnelle  constitue  le  scénario  d’usage  servant  de  référence  aux  mesures  réalisées.  
+ 
+ page  7  
+
+
+===== PAGE 8 =====
+Données  d’usage  observées  
+Les  données  d’usage  du  service  numérique  permettent  de  caractériser  le  contexte  réel  d’utilisation  et  
+d’orienter
+ 
+les
+ 
+priorités
+ 
+d’analyse
+ 
+environnementale.
+ 
+Données  observées  sur  la  période  d’analyse  ( 30  derniers  jours  glissants )  :  
+●  environ  124  000  sessions  ●  environ  26  000  utilisateurs  actifs ,  dont  environ  24  000  nouveaux  utilisateurs  ●  durée  moyenne  d’engagement  :  1  minute  33  secondes  
+Répartition  des  sources  de  trafic  
+●  trafic  organique  :  ~70  %  ●  trafic  direct  :  ~24  %  ●  trafic  social  :  ~1  %  ●  trafic  référent  :  ~1  %  
+Répartition  des  appareils  utilisés  
+●  appareils  mobiles  :  ~85  %  ●  ordinateurs  :  ~14  %  ●  autre  support  ~1%  
+Ces  données  mettent  en  évidence  un  usage  majoritairement  mobile  du  service  numérique  et  orientent  
+l’analyse
+ 
+environnementale
+ 
+vers
+ 
+les
+ 
+éléments
+ 
+les
+ 
+plus
+ 
+sollicités
+ 
+lors
+ 
+de
+ 
+l’utilisation
+ 
+réelle
+ 
+du
+ 
+service
+ 
+:
+ 
+ressources
+ 
+médias,
+ 
+poids
+ 
+des
+ 
+pages,
+ 
+exécution
+ 
+des
+ 
+scripts
+ 
+côté
+ 
+navigateur
+ 
+et
+ 
+transferts
+ 
+réseau.
+ 
+ 
+Données  et  outils  mobilisés  
+Les  analyses  reposent  sur  plusieurs  outils  d’observation  et  de  mesure  :  
+●  EcoIndex  ●  GreenIT  Analysis  ●  Meexr  ●  Chrome  DevTools  ●  Lighthouse  ●  outils  d’analyse  réseau  ●  outils  d’analyse  mémoire  ●  données  d’usage  et  d’audience  du  service  ●  SonarQube  
+Les  mesures  détaillées  et  résultats  d’analyse  sont  présentés  dans  les  annexes.  
+ 
+ 
+ page  8  
+
+
+===== PAGE 9 =====
+Lecture  par  phase  /  composant  (synthèse)  
+Dans  le  cadre  d’une  ACV  simplifiée  de  type  screening,  la  phase  d’utilisation  constitue  l’axe  principal  d’analyse  
+de
+ 
+cette
+ 
+étude.
+ 
+Cette  phase  est  celle  pour  laquelle  les  données  observables  et  mesurables  sont  les  plus  accessibles  dans  le  
+cadre
+ 
+du
+ 
+projet
+ 
+(données
+ 
+d’usage,
+ 
+mesures
+ 
+techniques,
+ 
+performances
+ 
+réseau,
+ 
+ressources
+ 
+chargées
+ 
+et
+ 
+comportements
+ 
+applicatifs).
+ 
+L’attention  se  portera  donc  principalement  sur  cette  phase  afin  d’identifier  les  principaux  leviers  d’amélioration  
+du
+ 
+service
+ 
+numérique.
+ 
+  
+Phase  ACV 
+Composants  techniques  associés 
+Fonction  de  chaque  composant 
+Hypothèses  /  remarques  d’usage 
+Impacts  environnementaux  pressentis 
+Extraction 
+Métaux  rares  (lithium,  cobalt),  plastiques,  verre 
+Fabrication  des  terminaux  (smartphones,  ordinateurs)  et  des  serveurs 
+Non  spéciﬁque  au  service,  dépend  du  renouvellement  des  appareils  (usage  majoritairement  mobile) 
+Extraction  minière,  pollution  des  sols  et  de  l’eau,  forte  empreinte  carbone  initiale 
+Fabrication 
+Smartphones,  ordinateurs,  serveurs  (hébergement  o2switch),  équipements  réseau 
+Permettre  l’accès  au  site  et  héberger  le  service  (exécution  du  code  PHP) 
+Infrastructure  mutualisée,  impact  amorti  sur  plusieurs  années 
+Consommation  énergétique  élevée,  émissions  de  CO₂,  utilisation  de  ressources  rares 
+Transport 
+Réseau  mobile  (4G/5G),  réseau  ﬁxe  (ﬁbre),  serveur  o2switch 
+Transport  des  données  (HTML,  CSS,  JavaScript,  images)  entre  serveur  et  utilisateur 
+85%  mobile,  124k  visiteurs/mois,  absence  de  CDN  identiﬁé,  hébergement  mutualisé  chez  o2switch  (data  centers  en  France,  électricité  d’origine  renouvelable  déclarée),  mutualisation  réduisant  l’impact  par  utilisateur 
+Consommation  énergétique  du  réseau,  impact  proportionnel  au  volume  de  données  transférées 
+Utilisation 
+PHP  (développement  natif),  Foundation  (CSS),  jQuery  3.6,  Swiper,  
+Génération  des  pages  côté  serveur,  aﬃchage  de  l’interface,  interactions  utilisateur,  aﬃchage  
+Résultat  :  124k  visiteurs/mois,  sessions  courtes  (~1min30),  usage  majoritairement  mobile  (~85%),  site  
+Consommation  batterie  (mobile),  sollicitation  CPU,  volume  de  données  élevé,  requêtes  externes  (services  tiers),  principal  poste  d’impact  du   page  9  
+
+
+===== PAGE 10 =====
+Leaﬂet,  Lightbox,  Evo  Calendar,  Facebook  Feed,  tarteaucitron.js 
+de  la  carte,  gestion  des  médias,  intégration  de  services  tiers  et  gestion  du  consentement 
+riche  en  médias  (images),  présence  de  scripts  tiers  (Facebook),  empilement  de  librairies  JavaScript 
+service 
+Maintenance 
+Code  PHP,  librairies  JavaScript,  scripts  tiers,  serveur  o2switch 
+Maintenir,  corriger  et  faire  évoluer  le  service  numérique 
+Risque  d’accumulation  de  librairies,  dette  technique,  ajout  progressif  de  contenu  et  fonctionnalités 
+Augmentation  du  poids  du  site,  consommation  croissante  de  ressources,  complexiﬁcation  du  système 
+Fin  de  vie 
+Terminaux  utilisateurs,  serveurs 
+Fin  d’exploitation  des  équipements  matériels 
+Renouvellement  des  équipements  (2  à  5  ans),  recyclage  partiel 
+Déchets  électroniques,  pollution,  perte  de  ressources 
+  
+Parcours  utilisateur  de  référence  pour  l’unité  fonctionnelle  
+Les  mesures  environnementales  ont  été  réalisées  à  l’aide  de  l’extension  GreenIT-Analysis  directement  dans  le  
+navigateur
+ 
+selon
+ 
+un
+ 
+scénario
+ 
+de
+ 
+navigation
+ 
+représentatif
+ 
+de
+ 
+l’usage
+ 
+réel.
+ 
+Les
+ 
+mesures
+ 
+ont
+ 
+été
+ 
+effectuées
+ 
+page
+ 
+par
+ 
+page
+ 
+afin
+ 
+d’obtenir
+ 
+une
+ 
+vision
+ 
+plus
+ 
+fidèle
+ 
+de
+ 
+l’impact
+ 
+du
+ 
+parcours
+ 
+utilisateur
+ 
+complet.
+ 
+ 
+Outil  EcoIndex  
+ 
+ 
+ page  10  
+
+
+
+===== PAGE 11 =====
+ 
+Date Url 
+Nombre  requêtes 
+Taille(kb) 
+Taille  du  dom 
+GES  (gCO2e) 
+Eau  (cl) 
+ecoIndex 
+Note 
+27/04/2026  11:48:15 
+https://www.dennlys-parc.com/ 
+62 60469 888 2.25 3.38 37.31 E 
+27/04/2026  11:48:34 
+https://www.dennlys-parc.com/pages/calendrier.php 
+45 480 495 1.66 2.49 66.84 C 
+27/04/2026  11:48:51 
+https://www.dennlys-parc.com/pages/attractions.php 
+85 1198 1185 2.29 3.43 35.52 E 
+27/04/2026  11:48:56 
+https://www.dennlys-parc.com/pages/tarif-public.php 
+56 178 408 1.61 2.42 69.39 C 
+27/04/2026  11:49:06 
+https://www.dennlys-parc.com/billetterie/ 
+35 772 322 1.51 2.26 74.69 B 
+27/04/2026  11:49:26 
+https://www.dennlys-parc.com/pages/restaurants.php 
+70 1172 415 1.79 2.68 60.55 C 
+27/04/2026  11:49:37 
+https://www.dennlys-parc.com/pages/services.php 
+76 282 418 1.72 2.58 63.89 C 
+ 
+Estimation  de  l’unité  fonctionnelle  (UF)  
+Afin  d’obtenir  une  vision  plus  représentative  de  l’impact  environnemental  du  service  numérique,  les  mesures  
+réalisées
+ 
+page
+ 
+par
+ 
+page
+ 
+ont
+ 
+été
+ 
+consolidées
+ 
+à
+ 
+l’échelle
+ 
+de
+ 
+l’unité
+ 
+fonctionnelle
+ 
+:
+ 
+«  Préparer  une  visite  sur  le  site  Dennlys  Parc  »  
+Les  données  environnementales  présentées  ci-dessous  correspondent  à  une  moyenne  globale  calculée  à  
+l’échelle
+ 
+de
+ 
+l’unité
+ 
+fonctionnelle
+ 
+«
+ 
+Préparer
+ 
+une
+ 
+visite
+ 
+sur
+ 
+le
+ 
+site
+ 
+Dennlys
+ 
+Parc
+ 
+».
+ 
+Elles  ont  été  obtenues  à  l’aide  de  l’outil  GreenIT-Analysis  selon  un  scénario  utilisateur  représentatif  du  
+parcours
+ 
+étudié,
+ 
+basé
+ 
+sur
+ 
+plusieurs
+ 
+pages
+ 
+clés
+ 
+du
+ 
+site
+ 
+et
+ 
+consolidé
+ 
+afin
+ 
+d’obtenir
+ 
+une
+ 
+vision
+ 
+globale
+ 
+de
+ 
+l’impact
+ 
+environnemental
+ 
+du
+ 
+parcours
+ 
+utilisateur.
+ 
+ Indicateur Valeur  moyenne  UF 
+Nombre  moyen  de  requêtes 61 
+Taille  moyenne  transférée 9  222  Ko 
+Taille  moyenne  du  DOM 590 
+Émissions  estimées 12,04  gCO₂e Consommation  d’eau  estimée 
+18,06  cl 
+EcoIndex  moyen 58,31 Note  environnementale C  page  11  
+
+
+===== PAGE 12 =====
+ 
+Estimation  du  flux  d’utilisation  
+Les  données  d’audience  observées  permettent  d’estimer  le  volume  d’utilisation  du  service  numérique.  
+Hypothèse  retenue  :  
+●  124  000  sessions  observées  sur  30  jours  ;  ●  parcours  utilisateur  moyen  estimé  à  environ  6  pages  ;  ●  environ  172  sessions  par  heure  ;  ●  soit  environ  29  unités  fonctionnelles  par  heure .  
+ Période Nombre  UF  estimées GES  estimés 1  heure ~29  UF ~0,35  kg  CO₂e 1  jour ~696  UF ~8,38  kg  CO₂e 30  jours ~20  880  UF ~251  kg  CO₂e 
+Ces  estimations  permettent  d’obtenir  un  ordre  de  grandeur  du  fonctionnement  réel  du  service  numérique  et  
+d’identifier
+ 
+les
+ 
+leviers
+ 
+d’optimisation
+ 
+ayant
+ 
+le
+ 
+potentiel
+ 
+d’impact
+ 
+le
+ 
+plus
+ 
+significatif.
+ 
+ 
+ page  12  
+
+
+===== PAGE 13 =====
+Limites  méthodologiques  
+Ces  valeurs  constituent  des  estimations  issues  d’une  ACV  simplifiée  de  type  screening.  
+Les  résultats  obtenus  reposent  sur  :  
+●  un  parcours  utilisateur  représentatif  ●  des  mesures  réalisées  sur  un  échantillon  de  pages  ●  une  extrapolation  basée  sur  les  données  d’usage  observées  
+Les  résultats  doivent  être  interprétés  comme  des  ordres  de  grandeur  destinés  à  orienter  les  priorités  
+d’amélioration
+ 
+environnementale.
+ 
+ 
+ 
+ page  13  
+
+
+===== PAGE 14 =====
+Cadrage  &  budget  environnemental  
+Axes  d’amélioration  -  de  l’ACV  à  l’action  
+Objectif  
+À  partir  des  constats  issus  de  l’analyse  ACV  simplifiée,  identifier  les  leviers  d’amélioration  les  plus  pertinents  
+et
+ 
+prioriser
+ 
+les
+ 
+actions
+ 
+permettant
+ 
+de
+ 
+réduire
+ 
+l’empreinte
+ 
+environnementale
+ 
+du
+ 
+service
+ 
+numérique.
+ 
+Les  actions  retenues  visent  à  agir  prioritairement  sur  la  phase  d’utilisation,  axe  principal  identifié  lors  de  
+l’analyse
+ 
+environnementale.
+ 
+ 
+Modèles  économiques  circulaires  
+L’objectif  consiste  à  inscrire  le  service  numérique  dans  une  logique  de  durabilité  et  d’amélioration  continue.  
+Actions  retenues  :  
+●  privilégier  l’optimisation  progressive  du  service  existant  ;  ●  limiter  les  refontes  complètes  lorsque  des  optimisations  ciblées  sont  envisageables  ;  ●  favoriser  une  évolution  maîtrisée  de  l’architecture  technique.  
+ 
+Design  et  développement  produit  
+Ce  levier  constitue  l’axe  principal  d’intervention  identifié  dans  le  cadre  de  cette  étude.  
+Actions  retenues  :  
+●  optimisation  du  poids  des  images  ;  ●  réduction  des  dépendances  JavaScript  ;  ●  audit  et  maîtrise  des  services  tiers  ;  ●  optimisation  du  chargement  des  ressources  ;  ●  limitation  des  requêtes  HTTP  ;  ●  amélioration  progressive  des  ressources  front-end.  
+ 
+Comportements  utilisateurs  
+L’objectif  consiste  à  faciliter  l’accès  aux  informations  utiles  tout  en  limitant  les  traitements  et  chargements  non  
+nécessaires.
+ 
+Actions  retenues  :  
+●  simplification  des  parcours  ;  ●  accès  rapide  aux  informations  essentielles  ;  ●  limitation  des  interactions  inutiles  ;  ●  amélioration  de  la  lisibilité  et  de  l’accès  aux  contenus.  
+ page  14  
+
+
+===== PAGE 15 =====
+ 
+Processus  et  exploitation  
+Les  actions  d’amélioration  doivent  également  s’inscrire  dans  la  durée.  
+Actions  retenues  :  
+●  intégration  progressive  des  bonnes  pratiques  d’éco-conception  ;  ●  suivi  des  performances  environnementales  ;  ●  maîtrise  des  dépendances  techniques  ;  ●  maintien  d’une  architecture  technique  simple  et  maintenable.  
+ 
+Priorités  d’éco-conception  retenues  
+Trois  axes  d’intervention  ressortent  comme  prioritaires  :  
+1.  Optimisation  des  images  
+Réduire  le  poids  des  ressources  médias  afin  de  limiter  les  transferts  réseau  et  la  sollicitation  des  terminaux.  
+2.  Rationalisation  des  dépendances  JavaScript  et  services  tiers  
+Réduire  les  traitements  côté  navigateur  et  maîtriser  les  ressources  externes  chargées.  
+3.  Optimisation  du  chargement  des  ressources  
+Mettre  en  œuvre  des  mécanismes  de  chargement  optimisé  afin  de  limiter  les  ressources  chargées  
+immédiatement.
+ 
+ 
+ page  15  
+
+
+===== PAGE 16 =====
+Référentiel  d’éco-conception  du  projet  
+Choix  des  référentiels  
+Le  référentiel  d’éco-conception  retenu  dans  le  cadre  de  ce  projet  s’appuie  principalement  sur  :  
+●  le  Référentiel  Général  d’éco-conception  des  Services  Numériques  (RGESN)  ;  ●  les  recommandations  et  fiches  du  référentiel  RWEB  GreenIT.fr.  
+ 
+La  sélection  des  bonnes  pratiques  a  été  réalisée  à  partir  :  
+●  des  constats  issus  de  l’Analyse  du  Cycle  de  Vie  simplifiée  ;  ●  des  priorités  d’amélioration  identifiées  lors  des  mesures  ;  ●  des  contraintes  techniques  du  projet  ;  ●  des  usages  observés  sur  le  service  numérique  étudié.  
+L’objectif  consiste  à  définir  des  actions  applicables  au  contexte  réel  du  projet  tout  en  maintenant  une  
+cohérence
+ 
+entre
+ 
+réduction
+ 
+d’impact
+ 
+environnemental,
+ 
+qualité
+ 
+d’usage
+ 
+et
+ 
+faisabilité
+ 
+technique.
+ 
+ Bonne  pratique  retenue 
+Source  (référentiel) 
+Phase  ACV  concernée 
+Pourquoi  prioritaire  ? 
+Applicabilité  projet 
+Optimiser  le  poids  des  images 
+RWEB_0049  /  RGESN  5.1  —  Optimiser  les  images 
+Utilisation 
+Réduit  fortement  le  volume  de  données  transférées,  notamment  sur  mobile 
+Oui,  pages  avec  visuels  du  parc,  univers  immersif  à  préserver 
+Mettre  en  place  le  lazy  loading 
+RWEB_0051  /  RGESN  6.5  —  Utiliser  le  chargement  paresseux 
+Transport  /  Utilisation 
+Évite  de  charger  immédiatement  des  ressources  non  visibles 
+Oui,  pages  longues,  images  et  médias  hors  
+ page  16  
+
+
+
+===== PAGE 17 =====
+écran 
+Mettre  en  cache  les  ressources 
+RWEB_0054  /  RGESN  4.3  et  6.2  —  Mettre  en  cache  les  ressources  souvent  accédées 
+Transport  /  Utilisation 
+Réduit  les  requêtes  répétées  et  la  consommation  réseau 
+Oui,  selon  conﬁguration  serveur  o2switch  et  ressources  statiques 
+Réduire  le  nombre  de  requêtes  HTTP 
+RWEB_0047  /  RGESN  6.1  et  4.9  —  Limiter  le  nombre  de  requêtes  HTTP 
+Transport 
+Diminue  le  traﬁc  réseau  et  améliore  les  performances 
+Oui,  optimisation  CSS/JS,  ressources  statiques  et  composants  front 
+Limiter  les  librairies  JavaScript 
+RWEB_0053  /  RGESN  3.2  et  6.1  —  Limiter  les  traitements  JavaScript  coûteux 
+Utilisation 
+Réduit  la  consommation  CPU  et  améliore  la  ﬂuidité  mobile 
+Oui,  audit  des  librairies  JS,  sliders,  animations,  composants  interactifs 
+Auditer  et  maîtriser  les  dépendances  externes 
+RWEB_0082  /  RGESN  6.7  —  Limiter  le  nombre  de  domaines  servant  les  ressources 
+Utilisation  /  Transport 
+Réduit  les  appels  externes  non  essentiels  et  la  dépendance  aux  domaines  tiers 
+Oui,  Facebook  Feed,  carte,  scripts  tiers  et  librairies  externes  à  auditer,  différer  ou  justiﬁer 
+Adopter  une  approche  mobile-ﬁrst 
+RWEB_0004  /  RGESN  2.5  —  Privilégier  une  approche  mobile-ﬁrst 
+Utilisation 
+Optimise  l’expérience  pour  l’usage  majoritaire  du  service,  avec  85  %  de  traﬁc  mobile 
+Oui,  priorisation  des  pages  clés  du  parcours  mobile 
+Limiter  les  contenus  inutiles 
+RWEB_0110  —  Adapter  les  textes  au  web 
+Utilisation 
+Réduit  le  volume  global  de  contenus  et  facilite  l’accès  à  l’information  utile 
+Oui,  contenus  éditoriaux,  blocs  redondants  ou  peu  utiles  à  revoir 
+Optimiser  le  parcours  utilisateur 
+RWEB_0005  /  RGESN  4.3  —  Optimiser  le  parcours  utilisateur 
+Utilisation 
+Réduit  les  interactions  inutiles  et  le  temps  passé  à  chercher  une  information 
+Oui,  accès  aux  horaires,  tarifs,  attractions  et  informations  pratiques 
+Suivre  les  performances  environnementales 
+RWEB_0116  —  Entretenir  son  site  régulièrement 
+Maintenance 
+Permet  d’éviter  la  dérive  du  poids  des  pages  et  de  suivre  les  gains  dans  le  temps 
+Oui,  suivi  EcoIndex,  poids  page,  requêtes  et  DOM 
+Stratégie  de  conformité  
+La  stratégie  retenue  consiste  à  intégrer  progressivement  ces  bonnes  pratiques  dans  le  cycle  de  vie  du  projet  
+afin
+ 
+de
+ 
+réduire
+ 
+l’empreinte
+ 
+environnementale
+ 
+du
+ 
+service
+ 
+numérique
+ 
+tout
+ 
+en
+ 
+maintenant
+ 
+les
+ 
+contraintes
+ 
+d’exploitation
+ 
+et
+ 
+l’expérience
+ 
+utilisateur.
+ 
+Une  attention  particulière  sera  portée  :  
+●  aux  performances  réseau  ;  ●  aux  ressources  front-end  ;   page  17  
+
+
+===== PAGE 18 =====
+●  aux  contenus  médias  ;  ●  aux  dépendances  techniques  ;  ●  au  suivi  des  indicateurs  environnementaux  dans  le  temps.  
+  
+ page  18  
+
+
+===== PAGE 19 =====
+Roadmap  environnementale  
+Cette  feuille  de  route  permet  également  de  projeter  une  organisation  pluridisciplinaire  mobilisant  différents  
+rôles
+ 
+autour
+ 
+d’un
+ 
+objectif
+ 
+commun
+ 
+de
+ 
+réduction
+ 
+de
+ 
+l’empreinte
+ 
+environnementale
+ 
+du
+ 
+service
+ 
+numérique.
+ 
+Même  si  le  projet  a  été  réalisé  individuellement  dans  le  cadre  de  cette  étude,  cette  structuration  permet  
+d’illustrer
+ 
+la
+ 
+coordination
+ 
+potentielle
+ 
+entre
+ 
+les
+ 
+dimensions
+ 
+UX,
+ 
+développement
+ 
+front-end,
+ 
+infrastructure,
+ 
+qualité,
+ 
+mesure
+ 
+environnementale
+ 
+et
+ 
+pilotage
+ 
+projet
+ 
+dans
+ 
+une
+ 
+logique
+ 
+d’amélioration
+ 
+continue.
+ 
+   Axe M1 M2 M3 M4 M5 M6 
+Development  Team  
+ UI/UX 
+Audit  mobile-ﬁrst 
+Revue  contenus  inutiles 
+Simpliﬁcation  navigation 
+Optimisation  parcours 
+Tests  parcours  mobile 
+Stabilisation  UX 
+ Frontend 
+Audit  poids  images 
+Lazy  loading  +  compression 
+Images  responsive 
+Réduction  requêtes  CSS/JS 
+Limitation  JS 
+Stabilisation 
+ 
+Backend  /  Infra 
+Audit  cache 
+Cache  navigateur 
+Optimisation  ressources  statiques 
+Miniﬁcation  CSS/JS 
+Cache  CDN  si  pertinent 
+Documentation 
+Mesure  /  Q&A  Team  
+ 
+Testing  Team 
+Tests  parcours  utilisateur 
+Vériﬁcation  responsive 
+Contrôle  poids  pages 
+Validation  performances 
+Contrôle  gains  environnementaux 
+Validation  ﬁnale 
+ KPI  &  ACV 
+Mesures  initiales  ACV  
+Contrôle  EcoIndex  
+Suivi  KPI  environnementaux  
+Comparatif  avant/après  
+Validation  objectifs  environnementaux  
+Suivi  ﬁnal 
+Content  Team 
+ Pilotage 
+Roadmap  +  backlog 
+Priorisation  Sprint  1 
+Rétro  Sprint  Vert 
+Arbitrage  technique 
+Préparation  restitution 
+Soutenance     
+ page  19  
+
+
+===== PAGE 20 =====
+Backlog  d’éco-conception  
+Afin  d’assurer  la  mise  en  œuvre  opérationnelle  des  objectifs  définis  dans  le  référentiel  d’éco-conception,  un  
+backlog
+ 
+dédié
+ 
+a
+ 
+été
+ 
+construit.
+ 
+Les  actions  retenues  s’appuient  sur  les  priorités  identifiées  lors  de  l’ACV  simplifiée  et  sur  les  bonnes  pratiques  
+sélectionnées
+ 
+dans
+ 
+le
+ 
+cadre
+ 
+du
+ 
+projet.
+ 
+Chaque  élément  du  backlog  associe  un  besoin  utilisateur,  un  objectif  environnemental,  un  indicateur  de  suivi  
+et
+ 
+un
+ 
+critère
+ 
+de
+ 
+validation
+ 
+permettant
+ 
+d’inscrire
+ 
+la
+ 
+démarche
+ 
+dans
+ 
+une
+ 
+logique
+ 
+d’amélioration
+ 
+continue.
+ 
+  
+ID User  story Objectif 
+BP  ciblée 
+KPI Repo  /  écran 
+Critère  de  réussite 
+Priorité 
+US-01 
+En  tant  que  visiteur  mobile,  je  veux  charger  rapidement  les  pages  clés  aﬁn  de  préparer  ma  visite  sans  attente  excessive. 
+Réduire  le  poids  des  pages  principales 
+RWEB_0049 
+Poids  page  /  EcoIndex 
+Pages  accueil,  tarifs,  attractions 
+-30  %  poids  images 
+Haute 
+US-02 
+En  tant  que  visiteur  mobile,  je  veux  accéder  aux  informations  utiles  sans  charger  tous  les  médias  immédiatement  aﬁn  de  réduire  le  temps  de  chargement  et  la  consommation  de  données. 
+Charger  uniquement  les  ressources  nécessaires 
+RWEB_0051 
+Poids  initial  /  requêtes 
+Pages  longues 
+Lazy  loading  actif 
+Haute 
+US-03 
+En  tant  que  visiteur  mobile,  je  veux  que  les  contenus  externes  non  essentiels  ne  soient  pas  chargés  automatiquement  aﬁn  d’accéder  plus  rapidement  aux  informations  principales. 
+Maîtriser  les  dépendances  externes 
+RWEB_0082 
+Requêtes  externes  /  domaines  tiers 
+Pages  avec  scripts  tiers 
+Ressources  externes  auditées 
+Haute 
+US-04 
+En  tant  que  visiteur  mobile,  je  veux  accéder  rapidement  aux  informations  essentielles  aﬁn  de  limiter  les  
+Simpliﬁer  le  parcours  utilisateur 
+RWEB_0005 
+Nombre  d’interactions  /  parcours 
+Pages  accueil  /  infos  pratiques 
+Réduction  étapes  non  essentielles 
+Moyenne 
+ page  20  
+
+
+===== PAGE 21 =====
+interactions  inutiles  et  trouver  rapidement  les  informations  utiles. 
+US-05 
+En  tant  que  visiteur  récurrent,  je  veux  bénéﬁcier  d’un  aﬃchage  plus  rapide  lors  de  mes  visites  suivantes  aﬁn  d’améliorer  mon  expérience  de  navigation. 
+Optimiser  le  cache  navigateur 
+RWEB_0054 
+Temps  chargement  /  requêtes 
+Ressources  statiques 
+Cache  opérationnel 
+Moyenne 
+US-06 
+En  tant  qu’administrateur  du  service  numérique,  je  veux  suivre  les  indicateurs  environnementaux  dans  le  temps  aﬁn  d’éviter  une  dérive  progressive  des  performances  environnementales. 
+Mettre  en  place  un  suivi  environnemental 
+RWEB_0116 
+EcoIndex  /  poids  page  /  requêtes 
+Global  projet 
+Suivi  régulier  déﬁni 
+Moyenne 
+   
+ page  21  
+
+
+===== PAGE 22 =====
+Implémentation  technique  et  stratégie  de  validation  
+Objectif  
+Afin  de  compléter  la  démarche  d’éco-conception  définie  lors  des  phases  d’analyse,  de  cadrage  et  de  
+priorisation,
+ 
+un
+ 
+environnement
+ 
+technique
+ 
+de
+ 
+validation
+ 
+a
+ 
+été
+ 
+mis
+ 
+en
+ 
+place
+ 
+afin
+ 
+d’expérimenter,
+ 
+mesurer
+ 
+et
+ 
+contrôler
+ 
+les
+ 
+optimisations
+ 
+environnementales
+ 
+retenues.
+ 
+L’objectif  consiste  à  intégrer  les  principes  d’éco-conception  directement  dans  le  cycle  de  développement  du  
+service
+ 
+numérique
+ 
+afin
+ 
+de
+ 
+vérifier
+ 
+leur
+ 
+efficacité
+ 
+et
+ 
+d’inscrire
+ 
+la
+ 
+démarche
+ 
+dans
+ 
+une
+ 
+logique
+ 
+d’amélioration
+ 
+continue.
+ 
+L’approche  retenue  vise  également  à  limiter  les  risques  liés  à  une  intervention  directe  sur  le  service  en  
+production
+ 
+en
+ 
+permettant
+ 
+de
+ 
+tester
+ 
+les
+ 
+optimisations
+ 
+dans
+ 
+un
+ 
+environnement
+ 
+maîtrisé
+ 
+avant
+ 
+validation.
+ 
+ 
+Approche  technique  retenue  
+src  GitHub  :  https://github.com/Christophe-008/dennlys-parc-digital-ecodesign-audit 
+Une  reproduction  partielle  d’éléments  représentatifs  du  service  numérique  a  été  réalisée  afin  de  disposer  d’un  
+environnement
+ 
+d’expérimentation
+ 
+dédié.
+ 
+Cette  approche  permet  :  
+●  d’observer  les  performances  initiales  ;  ●  d’implémenter  progressivement  les  optimisations  identifiées  ;  ●  de  mesurer  les  évolutions  obtenues  ;  ●  de  comparer  objectivement  les  résultats  avant  et  après  optimisation.  
+Les  travaux  d’expérimentation  portent  notamment  sur  :  
+●  optimisation  des  ressources  images  ;  ●  chargement  différé  des  médias  (lazy  loading)  ;  ●  rationalisation  des  ressources  front-end  ;  ●  optimisation  du  chargement  des  composants  ;  ●  réduction  des  traitements  inutiles  côté  navigateur  ;  ●  amélioration  progressive  des  performances  perçues.  
+ 
+Outils  d’intégration  continue  et  de  validation  technique  
+Afin  d’automatiser  les  contrôles,  fiabiliser  les  mesures  et  limiter  les  régressions,  plusieurs  outils  d’intégration  
+continue
+ 
+et
+ 
+de
+ 
+validation
+ 
+technique
+ 
+ont
+ 
+été
+ 
+intégrés
+ 
+dans
+ 
+l’environnement
+ 
+d’expérimentation.
+ 
+GitHub  Actions  
+ page  22  
+
+
+===== PAGE 23 =====
+Mise  en  place  d’une  chaîne  d’intégration  continue  permettant  d’exécuter  automatiquement  les  contrôles  définis  
+lors
+ 
+des
+ 
+évolutions
+ 
+du
+ 
+projet.
+ 
+Objectifs  :  
+●  automatisation  des  vérifications  ;  ●  réduction  des  régressions  ;  ●  suivi  continu  des  optimisations  mises  en  œuvre.  
+ 
+Lighthouse  CI  
+Intégration  d’audits  automatisés  permettant  de  mesurer  :  
+●  performances  ;  ●  accessibilité  ;  ●  bonnes  pratiques  ;  ●  qualité  SEO  ;  ●  indicateurs  liés  aux  performances  de  chargement.  
+Les  mesures  sont  utilisées  afin  de  comparer  les  évolutions  obtenues  après  implémentation  des  optimisations.  
+ 
+ 
+SonarQube  
+Intégration  d’un  outil  de  qualité  logicielle  permettant  d’évaluer  :  
+●  qualité  du  code  ;  ●  maintenabilité  ;  ●  dette  technique  ;  ●  détection  de  défauts  potentiels  ;  ●  fiabilité  du  code  produit.  
+ page  23  
+
+
+
+===== PAGE 24 =====
+L’objectif  consiste  à  limiter  l’accumulation  de  complexité  technique  pouvant  indirectement  contribuer  à  une  
+dégradation
+ 
+progressive
+ 
+des
+ 
+performances
+ 
+du
+ 
+service
+ 
+numérique.
+ 
+src  :  https://sonarqube.meexr.fr/projects 
+ 
+ 
+EcoIndex  et  GreenIT  Analysis  
+ page  24  
+
+
+
+===== PAGE 25 =====
+Utilisation  des  outils  d’évaluation  environnementale  afin  de  mesurer  :  
+●  poids  des  pages  ;  ●  nombre  de  requêtes  ;  ●  taille  du  DOM  ;  ●  émissions  estimées  ;  ●  consommation  d’eau  estimée  ;  ●  score  environnemental.  
+Ces  mesures  permettent  d’objectiver  les  améliorations  obtenues.  
+ 
+ 
+ page  25  
+
+
+
+===== PAGE 26 =====
+ 
+ 
+Stratégie  de  validation  
+Les  optimisations  mises  en  œuvre  font  l’objet  d’une  approche  comparative  reposant  sur  :  
+État  initial  :  
+●  mesures  techniques  avant  optimisation  ;  ●  collecte  des  indicateurs  environnementaux  ;  ●  audit  des  performances.  
+État  optimisé  :  
+●  implémentation  progressive  des  améliorations  ;  ●  nouvelles  mesures  automatisées  ;  ●  comparaison  des  résultats.  
+Les  résultats  obtenus  permettent  de  valider  les  gains  environnementaux  et  techniques  associés  aux  
+optimisations
+ 
+mises
+ 
+en
+ 
+œuvre
+ 
+et
+ 
+d’inscrire
+ 
+la
+ 
+démarche
+ 
+dans
+ 
+un
+ 
+processus
+ 
+d’amélioration
+ 
+continue.
+ 
+   page  26  
+
+
+
+===== PAGE 27 =====
+ 
+Indicateur Site  actuel  Dennlys  Parc 
+Migration  Astro  (sans  optimisation) 
+Astro  optimisé 
+Performance  Lighthouse 78 81 92 Accessibilité 89 89 95 Bonnes  pratiques 73 73 96 SEO 82 82 82 First  Contentful  Paint  (FCP) 
+0,6  s 0,5  s 0,5  s 
+Largest  Contentful  Paint  (LCP) 
+3,0  s 3,1  s 1,9  s 
+Speed  Index 2,0  s 1,4  s 0,6  s Cumulative  Layout  Shift 0 0 0 Images  optimisées ❌ ❌ ✅ Lazy  loading  médias ❌ ❌ ✅ 
+Optimisation  front Partielle Architecture  Astro 
+Astro  +  optimisation  ciblée Ressources  inutiles Présentes Présentes Réduction  appliquée 
+Validation  CI/CD Lighthouse  manuel CI  GitHub  Actions 
+CI  +  Lighthouse  +  EcoIndex   
+Démarche  d’amélioration  technique  retenue  
+L’objectif  n’était  pas  de  modifier  directement  le  service  en  production  mais  d’expérimenter  les  optimisations  
+dans
+ 
+un
+ 
+environnement
+ 
+technique
+ 
+maîtrisé.
+ 
+La  démarche  retenue  s’est  déroulée  en  trois  étapes  :  
+1.  Mesure  de  l’existant  
+●  analyse  du  site  réel  Dennlys  Parc  ;  ●  Lighthouse  ;  ●  EcoIndex  ;  ●  GreenIT  Analysis.  
+2.  Reproduction  technique  
+●  création  d’une  version  de  référence  via  AstroJS  ;  ●  reprise  fonctionnelle  d’éléments  représentatifs  ;  ●  conservation  volontaire  d’un  état  initial  sans  optimisation.  
+3.  Optimisation  progressive  
+●  composant  Image Astro  ;  ●  lazy  loading  ;  ●  optimisation  images  ;  ●  rationalisation  du  chargement  ;  ●  amélioration  du  rendu  front  ;  ●  validation  automatisée  via  GitHub  Actions,  Lighthouse  CI  et  SonarQube.  
+  page  27  
+
+
+===== PAGE 28 =====
+ 
+ page  28  
+
+
+
+===== PAGE 29 =====
+Conclusion  
+Cette  démarche  d’éco-conception  a  permis  d’identifier  les  principaux  postes  d’impact  environnemental  du  
+service
+ 
+numérique
+ 
+étudié
+ 
+et
+ 
+de
+ 
+construire
+ 
+une
+ 
+stratégie
+ 
+d’amélioration
+ 
+progressive
+ 
+adaptée
+ 
+au
+ 
+contexte
+ 
+réel
+ 
+du
+ 
+projet.
+ 
+L’Analyse  du  Cycle  de  Vie  simplifiée,  le  cadrage  environnemental,  la  définition  d’un  référentiel  
+d’éco-conception
+ 
+et
+ 
+la
+ 
+mise
+ 
+en
+ 
+place
+ 
+d’une
+ 
+démarche
+ 
+de
+ 
+validation
+ 
+technique
+ 
+ont
+ 
+permis
+ 
+d’inscrire
+ 
+les
+ 
+optimisations
+ 
+dans
+ 
+une
+ 
+logique
+ 
+d’amélioration
+ 
+continue.
+ 
+Les  expérimentations  réalisées  démontrent  qu’une  réduction  mesurable  de  l’empreinte  environnementale  peut  
+être
+ 
+obtenue
+ 
+sans
+ 
+dégrader
+ 
+la
+ 
+qualité
+ 
+d’usage
+ 
+ni
+ 
+remettre
+ 
+en
+ 
+cause
+ 
+l’architecture
+ 
+existante
+ 
+du
+ 
+service.
+ 
+Cette  approche  illustre  la  complémentarité  entre  performance  technique,  sobriété  numérique,  qualité  logicielle  
+et
+ 
+maintien
+ 
+d’une
+ 
+expérience
+ 
+utilisateur
+ 
+adaptée
+ 
+aux
+ 
+besoins
+ 
+métiers.
+ 
+ 
+ 
+ page  29  
+
+
+===== PAGE 30 =====
+Annexes  
+ page  30  
+
+
+
+===== PAGE 31 =====
+ 
+ page  31  
+
+
+
+===== PAGE 32 =====
+          MERCI  
+Upskilling  -  Éco-conception  des  services  numériques  
+ACV  simplifiée  •  Référentiel  d’éco-conception  •  Optimisation  technique  •  Mesure  environnementale  •  
+Amélioration
+ 
+continue
+ 
+ 
+ page  32  
